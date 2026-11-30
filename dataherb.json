@@ -25,8 +25,8 @@
         "path": "exports/records.jsonl",
         "format": "ndjson",
         "mediatype": "application/x-ndjson",
-        "rows": 1142,
-        "bytes": 978881,
+        "rows": 1123,
+        "bytes": 965492,
         "schema": {
           "fields": [
             {
