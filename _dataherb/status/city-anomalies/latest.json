@@ -17,36 +17,36 @@
     "url": "https://github.com/spikinglabs/city-anomalies"
   },
   "run": {
-    "id": "47038861817-1",
+    "id": "47277259854-1",
     "status": "success",
-    "started_at": "2026-12-03T04:56:15Z",
-    "finished_at": "2026-12-03T04:56:28Z",
-    "duration_seconds": 12.506,
+    "started_at": "2026-12-04T05:54:25Z",
+    "finished_at": "2026-12-04T05:54:38Z",
+    "duration_seconds": 12.329,
     "attempt": 1,
     "trigger": "schedule",
-    "url": "https://github.com/spikinglabs/city-anomalies/actions/runs/47038861817"
+    "url": "https://github.com/spikinglabs/city-anomalies/actions/runs/47277259854"
   },
   "last_success": {
-    "id": "47038861817-1",
+    "id": "47277259854-1",
     "status": "success",
-    "started_at": "2026-12-03T04:56:15Z",
-    "finished_at": "2026-12-03T04:56:28Z",
-    "duration_seconds": 12.506,
+    "started_at": "2026-12-04T05:54:25Z",
+    "finished_at": "2026-12-04T05:54:38Z",
+    "duration_seconds": 12.329,
     "attempt": 1,
     "trigger": "schedule",
-    "url": "https://github.com/spikinglabs/city-anomalies/actions/runs/47038861817"
+    "url": "https://github.com/spikinglabs/city-anomalies/actions/runs/47277259854"
   },
   "datasets": [
     {
       "id": "city-anomalies",
-      "rows": 1188
+      "rows": 1170
     }
   ],
   "checks": [
     {
       "name": "berlin-assemblies",
       "status": "pass",
-      "value": 1185
+      "value": 1168
     },
     {
       "name": "police-duesseldorf",
@@ -56,7 +56,7 @@
     {
       "name": "police-frankfurt",
       "status": "pass",
-      "value": 2
+      "value": 1
     },
     {
       "name": "police-hamburg",
@@ -75,8 +75,8 @@
     "sources": 5,
     "sources_failing": 0,
     "sources_degraded": 0,
-    "records": 1188,
-    "rejections": 34,
+    "records": 1170,
+    "rejections": 51,
     "pages": 5,
     "model_calls": 0,
     "cost_eur": 0.0
@@ -85,5 +85,5 @@
     "name": "gleanyard",
     "version": "0.8.2"
   },
-  "written_at": "2026-12-03T04:56:28Z"
+  "written_at": "2026-12-04T05:54:38Z"
 }
