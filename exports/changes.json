@@ -4,6 +4,537 @@
   "description": "Records added, changed or removed in the last 30 days, filtered by each source's rights.",
   "items": [
     {
+      "id": "rec_213c4a6a95f546d117f7:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Brückenleuchten / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 18:00",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_213c4a6a95f546d117f7",
+          "title": "Brückenleuchten",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "18:00",
+          "end_time": "22:00",
+          "place": "Hobrechtsfelder Chaussee",
+          "postcode": "13125",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-31T10:54:29.384793+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_fc329723de840daf0d26:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Menschlichkeit und Solidarität statt Nationalismus und Kapitalismus / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 18:00",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_fc329723de840daf0d26",
+          "title": "Menschlichkeit und Solidarität statt Nationalismus und Kapitalismus",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "18:00",
+          "end_time": "19:30",
+          "place": "Oranienplatz",
+          "postcode": "10999",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-12-03T04:56:18.473225+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_c10731bf5ba8780b7e43:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Gedenken an Paul Junius / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 18:00",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_c10731bf5ba8780b7e43",
+          "title": "Gedenken an Paul Junius",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "place": "Rügener Str. 22",
+          "postcode": "13355",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-12-03T04:56:18.473225+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_75428d71a72f46a56716:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Solidarisch gegen Antisemitismus. Mahnwache zum Schutz jüdischen Lebens. (vom 30.10.2026 bis 26.03.2027 - jeweils Fr.) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 17:30",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_75428d71a72f46a56716",
+          "title": "Solidarisch gegen Antisemitismus. Mahnwache zum Schutz jüdischen Lebens. (vom 30.10.2026 bis 26.03.2027 - jeweils Fr.)",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "17:30",
+          "end_time": "19:00",
+          "place": "Fraenkelufer 10",
+          "postcode": "10999",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-31T10:54:29.384793+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_3a4435e692b6bce805bb:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Für ein Ende des Genozids in Gaza, für ein Ende des Siedlerterrors und des Siedlungsbaus im Westjordanland, gegen die Folter an palästinensischen Gefangenen und gegen die Todesstrafe, Stopp aller militärischen Kooperation mit Israel, Schutz von Wissenschafts-, Meinungs-, Versammlungs- freiheit. (vom 04.09. bis 18.12.2026 - jeweils Fr.) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 17:00",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_3a4435e692b6bce805bb",
+          "title": "Für ein Ende des Genozids in Gaza, für ein Ende des Siedlerterrors und des Siedlungsbaus im Westjordanland, gegen die Folter an palästinensischen Gefangenen und gegen die Todesstrafe, Stopp aller militärischen Kooperation mit Israel, Schutz von Wissenschafts-, Meinungs-, Versammlungs- freiheit. (vom 04.09. bis 18.12.2026 - jeweils Fr.)",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "17:00",
+          "end_time": "18:15",
+          "place": "Blücherplatz 1",
+          "postcode": "10961",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-31T10:54:29.384793+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_11aea21e019218272e69:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Schluss mit EU-Sanktionen gegen Journalisten! / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 17:00",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_11aea21e019218272e69",
+          "title": "Schluss mit EU-Sanktionen gegen Journalisten!",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "17:00",
+          "end_time": "18:00",
+          "place": "Pariser Platz",
+          "postcode": "10117",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-31T10:54:29.384793+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_14a38af4eec00cf14b55:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Gegen Speziesismus – Für eine vegane Gesellschaft (vom 06.11.2026 bis 29.01.2027 - jeweils Fr.) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 16:00",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_14a38af4eec00cf14b55",
+          "title": "Gegen Speziesismus – Für eine vegane Gesellschaft (vom 06.11.2026 bis 29.01.2027 - jeweils Fr.)",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "16:00",
+          "end_time": "19:00",
+          "place": "Pariser Platz",
+          "postcode": "10117",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-11-10T13:26:28.839433+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_1a1a292afdc26c64ef02:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Russisches Haus schließen! - Keine Indoktrinierung mehr von Kindern und Jugendlichen- Schluß mit der illegalen Kameraüberwachung durch den russ. Staat - Keine Rekrutierung mehr von Wegwerfagenten und Beherbergung von Spionen - Durchsetzung der EU-Sanktionen zur Schließung des Russ. Hauses - Verhinderung der Aufstachelung der russ. Community - Wir fordern die Bundesregierung auf, die Staatsverträge zur Betreibung des Russ. Hauses regulär zum 06.12.2026 zu kündigen und nicht weiter zu verlängern. Zum Schutz der Demokratie und Freiheit in Europa keine Plattform mehr für russische Soft Power und staatliche Propaganda in Berlin. (vom 13.07. bis 06.12.2026 - jeweils Mo.,Di.,Mi.,Do.,Fr.) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 16:00",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_1a1a292afdc26c64ef02",
+          "title": "Russisches Haus schließen! - Keine Indoktrinierung mehr von Kindern und Jugendlichen- Schluß mit der illegalen Kameraüberwachung durch den russ. Staat - Keine Rekrutierung mehr von Wegwerfagenten und Beherbergung von Spionen - Durchsetzung der EU-Sanktionen zur Schließung des Russ. Hauses - Verhinderung der Aufstachelung der russ. Community - Wir fordern die Bundesregierung auf, die Staatsverträge zur Betreibung des Russ. Hauses regulär zum 06.12.2026 zu kündigen und nicht weiter zu verlängern. Zum Schutz der Demokratie und Freiheit in Europa keine Plattform mehr für russische Soft Power und staatliche Propaganda in Berlin. (vom 13.07. bis 06.12.2026 - jeweils Mo.,Di.,Mi.,Do.,Fr.)",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "16:00",
+          "end_time": "19:00",
+          "place": "Friedrichstr. 176-179",
+          "postcode": "10117",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-31T10:54:29.384793+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_0363a58cbd3353f2b1c8:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Mahnwache gegen rechtsextremistische Tendenzen in Politik und Gesellschaft / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 15:00",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_0363a58cbd3353f2b1c8",
+          "title": "Mahnwache gegen rechtsextremistische Tendenzen in Politik und Gesellschaft",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "place": "Alexanderplatz",
+          "postcode": "10178",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-31T10:54:29.384793+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_4d97de33d9b27b8fa4ae:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Falun Dafa ist gut! – Wahrhaftigkeit, Güte, Nachsicht sind gut! Stoppt die Verfolgung von Falun Gong in China durch die bösartige Kommunistische Partei Chinas! Stoppt den staatlich organisierten Organraub an Falun- Gong-Praktiziere- nden! Tuidang – Schnell austreten aus allen Organisationen der KP-Chinas! (vom 07.11. bis 28.12.2026 - jeweils Mo.,Di.,Mi.,Do.,Fr.,Sa.) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 13:00",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_4d97de33d9b27b8fa4ae",
+          "title": "Falun Dafa ist gut! – Wahrhaftigkeit, Güte, Nachsicht sind gut! Stoppt die Verfolgung von Falun Gong in China durch die bösartige Kommunistische Partei Chinas! Stoppt den staatlich organisierten Organraub an Falun- Gong-Praktiziere- nden! Tuidang – Schnell austreten aus allen Organisationen der KP-Chinas! (vom 07.11. bis 28.12.2026 - jeweils Mo.,Di.,Mi.,Do.,Fr.,Sa.)",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "13:00",
+          "end_time": "17:00",
+          "place": "S-Bhf. Treptower Park",
+          "postcode": "12435",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-11-10T13:26:28.839433+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_8bbc7ecb58a6be39ba79:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: The American Dream: Prove Me Wrong America is the best country in the world. Change my mind. / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 11:30",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_8bbc7ecb58a6be39ba79",
+          "title": "The American Dream: Prove Me Wrong America is the best country in the world. Change my mind.",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "11:30",
+          "end_time": "14:30",
+          "place": "Dorothea-Schlegel-Platz",
+          "postcode": "10117",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-11-10T13:26:28.839433+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_1c727d61ea3b7f0b4ede:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Nein zur Hinrichtung im Iran, insbesondere der Todesstrafen gegen junge Menschen / Gedenken an die hingerichteten jungen Menschen („Tempel der Hinrichtungen“) (vom 01.10. bis 25.12.2026 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 11:00",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_1c727d61ea3b7f0b4ede",
+          "title": "Nein zur Hinrichtung im Iran, insbesondere der Todesstrafen gegen junge Menschen / Gedenken an die hingerichteten jungen Menschen („Tempel der Hinrichtungen“) (vom 01.10. bis 25.12.2026 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.)",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "11:00",
+          "end_time": "15:00",
+          "place": "Podbielskiallee 67",
+          "postcode": "14195",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-31T10:54:29.384793+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_5cb352db69bbf8619948:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Die Verfolgung von FALUN DAFA / FALUN-GONG Praktizierenden in China beenden, Gerechtigkeit und Wiedergutmachung für alle von der KP Verfolgte (vom 01.01. bis 31.12.2026 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 10:30",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_5cb352db69bbf8619948",
+          "title": "Die Verfolgung von FALUN DAFA / FALUN-GONG Praktizierenden in China beenden, Gerechtigkeit und Wiedergutmachung für alle von der KP Verfolgte (vom 01.01. bis 31.12.2026 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.)",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "10:30",
+          "end_time": "13:00",
+          "place": "Jannowitzbrücke",
+          "postcode": "10179",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-31T10:54:29.384793+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_35b30fff7a9a0114d393:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Empty Beds – Mahnwache mit Installation für die von Russland verschleppten ukrainischen Kinder. Aufruf an Entscheidungsträger*innen, sich für ihre Rückkehr einzusetzen. (vom 03.12. bis 11.12.2026 - täglich) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 10:00",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_35b30fff7a9a0114d393",
+          "title": "Empty Beds – Mahnwache mit Installation für die von Russland verschleppten ukrainischen Kinder. Aufruf an Entscheidungsträger*innen, sich für ihre Rückkehr einzusetzen. (vom 03.12. bis 11.12.2026 - täglich)",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "10:00",
+          "end_time": "20:00",
+          "place": "Unter den Linden 63",
+          "postcode": "10117",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-12-03T04:56:18.473225+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_f7d7c37ae61a3194ea46:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: FridaysForFuture; Klimamahnwache - für die Einhaltung des Pariser Abkommens und generell (vom 03.07. bis 25.12.2026 - jeweils Fr.) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 10:00",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_f7d7c37ae61a3194ea46",
+          "title": "FridaysForFuture; Klimamahnwache - für die Einhaltung des Pariser Abkommens und generell (vom 03.07. bis 25.12.2026 - jeweils Fr.)",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "10:00",
+          "end_time": "12:00",
+          "place": "Platz der Republik",
+          "postcode": "10557",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-31T10:54:29.384793+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_105fcb8d579414cc61cf:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Protest gegen Bußßgeld wegen Flyerverteilung vor Rheinmetall Waffenfabrik / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 09:30",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_105fcb8d579414cc61cf",
+          "title": "Protest gegen Bußßgeld wegen Flyerverteilung vor Rheinmetall Waffenfabrik",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "09:30",
+          "end_time": "11:00",
+          "place": "Kirchstr. 6",
+          "postcode": "10557",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-12-03T04:56:18.473225+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_7ba357787d783206774f:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Sichere Schulwege machen unsere Kinder stark –Neumannstraße für alle sicher machen! Gefordert wird der Bau des seit 2010 geplanten Radwegs auf der Neumannstraße, die sichere Gestaltung der Kreuzungsbereiche für alle Verkehrsteilnehmenden und die Einrichtung von sicheren Ankommenszonen rings um Schulen und Kitas... / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 07:15",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_7ba357787d783206774f",
+          "title": "Sichere Schulwege machen unsere Kinder stark –Neumannstraße für alle sicher machen! Gefordert wird der Bau des seit 2010 geplanten Radwegs auf der Neumannstraße, die sichere Gestaltung der Kreuzungsbereiche für alle Verkehrsteilnehmenden und die Einrichtung von sicheren Ankommenszonen rings um Schulen und Kitas...",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "07:15",
+          "end_time": "08:00",
+          "route": "Neumannstr. Ecke Kissingenstraße (AK) - Neumannstr. (in südlicher Richtung) - Neumannstr. Ecke Arnold-Zweig- Str. (ZK) - Neumannstr. (in südlicher Richtung) - Eschengraben (südlicher Arm!) - Eschengraben 56 (EK)",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-12-03T04:56:18.473225+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_f2ad315fab08cca9527e:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Streikversammlung (vom 03.12. bis 04.12.2026 - täglich) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 05:45",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_f2ad315fab08cca9527e",
+          "title": "Streikversammlung (vom 03.12. bis 04.12.2026 - täglich)",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "05:45",
+          "end_time": "17:00",
+          "place": "Luisenstr. 65",
+          "postcode": "10117",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-12-03T04:56:18.473225+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
+      "id": "rec_8f15c19a1a50d4fb9cf5:removed:2026-12-06T14:21:48.187601+00:00",
+      "title": "Removed: Sitzstreik und Mahnwache für Menschenrechte im Iran, sowie für eine Neubewertung der diplomatischen Beziehungen (vom 02.10. bis 30.12.2026 - täglich) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-12-04 / 00:00",
+      "date_published": "2026-12-06T14:21:48.187601+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_8f15c19a1a50d4fb9cf5",
+          "title": "Sitzstreik und Mahnwache für Menschenrechte im Iran, sowie für eine Neubewertung der diplomatischen Beziehungen (vom 02.10. bis 30.12.2026 - täglich)",
+          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+          "city": "Berlin",
+          "kind": "assembly",
+          "start_date": "2026-12-04",
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "place": "Platz der Republik 1",
+          "postcode": "10557",
+          "_source": {
+            "source_id": "berlin-assemblies",
+            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
+            "retrieved_at": "2026-12-05T14:17:11.511742+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-31T10:54:29.384793+00:00"
+          }
+        }
+      },
+      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+    },
+    {
       "id": "rec_25e6239dfdb127238386:removed:2026-12-05T14:17:16.640808+00:00",
       "title": "Removed: POL-F: 261201- 1491 Frankfurt - BAB 648: Verkehrsunfall mit zwei Leichtverletzten und Sperrung der Autobahn / https://www.presseportal.de/blaulicht/pm/4970/6401531",
       "date_published": "2026-12-05T14:17:16.640808+00:00",
@@ -13404,508 +13935,6 @@
             "retrieved_at": "2026-11-24T15:50:25.046777+00:00",
             "mode": "selectors",
             "first_seen": "2026-11-24T15:50:25.046777+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
-    },
-    {
-      "id": "rec_b08d9258431530154f6c:added:2026-11-24T15:50:25.634523+00:00",
-      "title": "Added: Übergabe der Handlungsempfehlungen der unabhängige Experten*in- nenkomission zur Verbesserung des Schutzes von Prostitutirten / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-11-25 / 13:30",
-      "date_published": "2026-11-24T15:50:25.634523+00:00",
-      "_gleanyard": {
-        "change": "added",
-        "record": {
-          "id": "rec_b08d9258431530154f6c",
-          "title": "Übergabe der Handlungsempfehlungen der unabhängige Experten*in- nenkomission zur Verbesserung des Schutzes von Prostitutirten",
-          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-          "city": "Berlin",
-          "kind": "assembly",
-          "start_date": "2026-11-25",
-          "start_time": "13:30",
-          "end_time": "16:30",
-          "place": "Mauerstr. 26",
-          "postcode": "10117",
-          "_source": {
-            "source_id": "berlin-assemblies",
-            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-            "retrieved_at": "2026-11-24T15:50:25.046777+00:00",
-            "mode": "selectors",
-            "first_seen": "2026-11-24T15:50:25.046777+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
-    },
-    {
-      "id": "rec_0912a9d4304276a8cca4:added:2026-11-24T15:50:25.634523+00:00",
-      "title": "Added: Menschenrechtslage im Iran – Protest gegen Hinrichtungen im Iran / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-11-25 / 12:00",
-      "date_published": "2026-11-24T15:50:25.634523+00:00",
-      "_gleanyard": {
-        "change": "added",
-        "record": {
-          "id": "rec_0912a9d4304276a8cca4",
-          "title": "Menschenrechtslage im Iran – Protest gegen Hinrichtungen im Iran",
-          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-          "city": "Berlin",
-          "kind": "assembly",
-          "start_date": "2026-11-25",
-          "start_time": "12:00",
-          "end_time": "17:00",
-          "place": "Teltower Damm 26",
-          "postcode": "14169",
-          "_source": {
-            "source_id": "berlin-assemblies",
-            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-            "retrieved_at": "2026-11-24T15:50:25.046777+00:00",
-            "mode": "selectors",
-            "first_seen": "2026-11-24T15:50:25.046777+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
-    },
-    {
-      "id": "rec_92951bc5a7cf3b6ade08:added:2026-11-24T15:50:25.634523+00:00",
-      "title": "Added: Diktator Ilham Aliyev, beenden Sie die politische Repression und Folter! Freiheit für alle politischen Gefangenen! / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-11-25 / 11:00",
-      "date_published": "2026-11-24T15:50:25.634523+00:00",
-      "_gleanyard": {
-        "change": "added",
-        "record": {
-          "id": "rec_92951bc5a7cf3b6ade08",
-          "title": "Diktator Ilham Aliyev, beenden Sie die politische Repression und Folter! Freiheit für alle politischen Gefangenen!",
-          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-          "city": "Berlin",
-          "kind": "assembly",
-          "start_date": "2026-11-25",
-          "start_time": "11:00",
-          "end_time": "15:00",
-          "place": "Werderscher Markt 1",
-          "postcode": "10117",
-          "_source": {
-            "source_id": "berlin-assemblies",
-            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-            "retrieved_at": "2026-11-24T15:50:25.046777+00:00",
-            "mode": "selectors",
-            "first_seen": "2026-11-24T15:50:25.046777+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
-    },
-    {
-      "id": "rec_15a5fca1c4380ead268f:added:2026-11-24T15:50:25.634523+00:00",
-      "title": "Added: Streikversammlung (vom 23.11. bis 27.11.2026 - täglich) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-11-25 / 05:45",
-      "date_published": "2026-11-24T15:50:25.634523+00:00",
-      "_gleanyard": {
-        "change": "added",
-        "record": {
-          "id": "rec_15a5fca1c4380ead268f",
-          "title": "Streikversammlung (vom 23.11. bis 27.11.2026 - täglich)",
-          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-          "city": "Berlin",
-          "kind": "assembly",
-          "start_date": "2026-11-25",
-          "start_time": "05:45",
-          "end_time": "17:00",
-          "place": "Luisenstr. 65",
-          "postcode": "10117",
-          "_source": {
-            "source_id": "berlin-assemblies",
-            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-            "retrieved_at": "2026-11-24T15:50:25.046777+00:00",
-            "mode": "selectors",
-            "first_seen": "2026-11-24T15:50:25.046777+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
-    },
-    {
-      "id": "rec_bf8c55ccd2ea59556945:added:2026-11-24T15:50:25.634523+00:00",
-      "title": "Added: Streikversammlung (vom 23.11. bis 27.11.2026 - täglich) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2026-11-24 / 05:45",
-      "date_published": "2026-11-24T15:50:25.634523+00:00",
-      "_gleanyard": {
-        "change": "added",
-        "record": {
-          "id": "rec_bf8c55ccd2ea59556945",
-          "title": "Streikversammlung (vom 23.11. bis 27.11.2026 - täglich)",
-          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-          "city": "Berlin",
-          "kind": "assembly",
-          "start_date": "2026-11-24",
-          "start_time": "05:45",
-          "end_time": "17:00",
-          "place": "Luisenstr. 65",
-          "postcode": "10117",
-          "_source": {
-            "source_id": "berlin-assemblies",
-            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-            "retrieved_at": "2026-11-24T15:50:25.046777+00:00",
-            "mode": "selectors",
-            "first_seen": "2026-11-24T15:50:25.046777+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
-    },
-    {
-      "id": "rec_580553a99552d6105898:removed:2026-11-23T15:55:31.821353+00:00",
-      "title": "Removed: POL-F: 261119 - 1447 Frankfurt: Erhebliche Verkehrseinschränkungen aufgrund diverser Innenstadtlagen am 20.11.2026 / https://www.presseportal.de/blaulicht/pm/4970/6394097",
-      "date_published": "2026-11-23T15:55:31.821353+00:00",
-      "_gleanyard": {
-        "change": "removed",
-        "record": {
-          "id": "rec_580553a99552d6105898",
-          "title": "POL-F: 261119 - 1447 Frankfurt: Erhebliche Verkehrseinschränkungen aufgrund diverser Innenstadtlagen am 20.11.2026",
-          "source_url": "https://www.presseportal.de/blaulicht/pm/4970/6394097",
-          "city": "Frankfurt am Main",
-          "kind": "police_notice",
-          "published": "2026-11-19T14:03:13+01:00",
-          "_source": {
-            "source_id": "police-frankfurt",
-            "url": "https://www.presseportal.de/rss/dienststelle_4970.rss2",
-            "retrieved_at": "2026-11-22T13:18:34.840820+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-20T13:58:50.047723+00:00"
-          }
-        }
-      },
-      "url": "https://www.presseportal.de/rss/dienststelle_4970.rss2"
-    },
-    {
-      "id": "rec_6da3e79c60b98e12d95c:removed:2026-11-23T15:55:29.515591+00:00",
-      "title": "Removed: POL-D: Stadtmitte: Versammlungen in der Düsseldorfer Innenstadt - Polizei mit starken Kräften im Einsatz - Verkehrsbeeinträchtigungen erwartet / https://www.presseportal.de/blaulicht/pm/13248/6389306",
-      "date_published": "2026-11-23T15:55:29.515591+00:00",
-      "_gleanyard": {
-        "change": "removed",
-        "record": {
-          "id": "rec_6da3e79c60b98e12d95c",
-          "title": "POL-D: Stadtmitte: Versammlungen in der Düsseldorfer Innenstadt - Polizei mit starken Kräften im Einsatz - Verkehrsbeeinträchtigungen erwartet",
-          "source_url": "https://www.presseportal.de/blaulicht/pm/13248/6389306",
-          "city": "Düsseldorf",
-          "kind": "police_notice",
-          "published": "2026-11-12T12:21:38+01:00",
-          "_source": {
-            "source_id": "police-duesseldorf",
-            "url": "https://www.presseportal.de/rss/dienststelle_13248.rss2",
-            "retrieved_at": "2026-11-22T13:18:32.603375+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-12T13:43:56.348386+00:00"
-          }
-        }
-      },
-      "url": "https://www.presseportal.de/rss/dienststelle_13248.rss2"
-    },
-    {
-      "id": "rec_63fbe4fd4a2900436e93:added:2026-11-21T13:26:29.782880+00:00",
-      "title": "Added: POL-K: 261120-5-K Versammlungen in Köln beendet - Friedliche Kundgebungen trotz einzelner Zwischenfälle / https://www.presseportal.de/blaulicht/pm/12415/6395070",
-      "date_published": "2026-11-21T13:26:29.782880+00:00",
-      "_gleanyard": {
-        "change": "added",
-        "record": {
-          "id": "rec_63fbe4fd4a2900436e93",
-          "title": "POL-K: 261120-5-K Versammlungen in Köln beendet - Friedliche Kundgebungen trotz einzelner Zwischenfälle",
-          "source_url": "https://www.presseportal.de/blaulicht/pm/12415/6395070",
-          "city": "Köln",
-          "kind": "police_notice",
-          "published": "2026-11-20T19:12:26+01:00",
-          "_source": {
-            "source_id": "police-koeln",
-            "url": "https://www.presseportal.de/rss/dienststelle_12415.rss2",
-            "retrieved_at": "2026-11-21T13:26:29.780864+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-21T13:26:29.780864+00:00"
-          }
-        }
-      },
-      "url": "https://www.presseportal.de/rss/dienststelle_12415.rss2"
-    },
-    {
-      "id": "rec_31661e27829a988eb4dd:added:2026-11-21T13:26:20.580918+00:00",
-      "title": "Added: Falun Dafa ist gut! – Wahrhaftigkeit, Barmherzigkeit, Nachsicht sind gut! Stoppt die Verfolgung von Falun Gong in China durch die bösartige Kommunistische Partei Chinas! Stoppt den staatlich organisierten Organraub an Falun Gong-Praktizierenden! Tuidang – Schnell austreten aus allen Organisationen der KP-Chinas! (vom 01.01. bis 31.12.2027 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2027-12-26 / 12:00",
-      "date_published": "2026-11-21T13:26:20.580918+00:00",
-      "_gleanyard": {
-        "change": "added",
-        "record": {
-          "id": "rec_31661e27829a988eb4dd",
-          "title": "Falun Dafa ist gut! – Wahrhaftigkeit, Barmherzigkeit, Nachsicht sind gut! Stoppt die Verfolgung von Falun Gong in China durch die bösartige Kommunistische Partei Chinas! Stoppt den staatlich organisierten Organraub an Falun Gong-Praktizierenden! Tuidang – Schnell austreten aus allen Organisationen der KP-Chinas! (vom 01.01. bis 31.12.2027 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.)",
-          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-          "city": "Berlin",
-          "kind": "assembly",
-          "start_date": "2027-12-26",
-          "start_time": "12:00",
-          "end_time": "14:30",
-          "place": "Jannowitzbrücke",
-          "postcode": "10179",
-          "_source": {
-            "source_id": "berlin-assemblies",
-            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-            "retrieved_at": "2026-11-21T13:26:20.308422+00:00",
-            "mode": "selectors",
-            "first_seen": "2026-11-21T13:26:20.308422+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
-    },
-    {
-      "id": "rec_efb47a237091759ce340:removed:2026-11-20T13:58:54.540927+00:00",
-      "title": "Removed: POL-K: POL-K: 261113-1-K \"Deine Disco\" im Polizeipräsidium - Einladung zur Berichterstattung über Jürgen Becker / https://www.presseportal.de/blaulicht/pm/12415/6389774",
-      "date_published": "2026-11-20T13:58:54.540927+00:00",
-      "_gleanyard": {
-        "change": "removed",
-        "record": {
-          "id": "rec_efb47a237091759ce340",
-          "title": "POL-K: POL-K: 261113-1-K \"Deine Disco\" im Polizeipräsidium - Einladung zur Berichterstattung über Jürgen Becker",
-          "source_url": "https://www.presseportal.de/blaulicht/pm/12415/6389774",
-          "city": "Köln",
-          "kind": "police_notice",
-          "published": "2026-11-13T08:53:20+01:00",
-          "_source": {
-            "source_id": "police-koeln",
-            "url": "https://www.presseportal.de/rss/dienststelle_12415.rss2",
-            "retrieved_at": "2026-11-19T14:23:57.442224+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-13T13:04:00.712765+00:00"
-          }
-        }
-      },
-      "url": "https://www.presseportal.de/rss/dienststelle_12415.rss2"
-    },
-    {
-      "id": "rec_3d9b5f95bd3691a0f123:added:2026-11-20T13:58:54.540927+00:00",
-      "title": "Added: POL-K: 261119-2-K Polizei passt Einsatzplanung nach Gerichtsentscheid an - Versammlung von \"Gen Z regelt Köln\" führt durch die Innenstadt / https://www.presseportal.de/blaulicht/pm/12415/6394250",
-      "date_published": "2026-11-20T13:58:54.540927+00:00",
-      "_gleanyard": {
-        "change": "added",
-        "record": {
-          "id": "rec_3d9b5f95bd3691a0f123",
-          "title": "POL-K: 261119-2-K Polizei passt Einsatzplanung nach Gerichtsentscheid an - Versammlung von \"Gen Z regelt Köln\" führt durch die Innenstadt",
-          "source_url": "https://www.presseportal.de/blaulicht/pm/12415/6394250",
-          "city": "Köln",
-          "kind": "police_notice",
-          "published": "2026-11-19T20:37:37+01:00",
-          "_source": {
-            "source_id": "police-koeln",
-            "url": "https://www.presseportal.de/rss/dienststelle_12415.rss2",
-            "retrieved_at": "2026-11-20T13:58:54.537222+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-20T13:58:54.537222+00:00"
-          }
-        }
-      },
-      "url": "https://www.presseportal.de/rss/dienststelle_12415.rss2"
-    },
-    {
-      "id": "rec_41f14e1209dd2fb2486b:removed:2026-11-20T13:58:50.052644+00:00",
-      "title": "Removed: POL-F: 261119 - 1347 Frankfurt: Erhebliche Verkehrseinschränkungen aufgrund diverser Innenstadtlagen am 20.11.2026 / https://www.presseportal.de/blaulicht/pm/4970/6394097",
-      "date_published": "2026-11-20T13:58:50.052644+00:00",
-      "_gleanyard": {
-        "change": "removed",
-        "record": {
-          "id": "rec_41f14e1209dd2fb2486b",
-          "title": "POL-F: 261119 - 1347 Frankfurt: Erhebliche Verkehrseinschränkungen aufgrund diverser Innenstadtlagen am 20.11.2026",
-          "source_url": "https://www.presseportal.de/blaulicht/pm/4970/6394097",
-          "city": "Frankfurt am Main",
-          "kind": "police_notice",
-          "published": "2026-11-19T14:03:13+01:00",
-          "_source": {
-            "source_id": "police-frankfurt",
-            "url": "https://www.presseportal.de/rss/dienststelle_4970.rss2",
-            "retrieved_at": "2026-11-19T14:23:52.683876+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-19T14:23:52.683876+00:00"
-          }
-        }
-      },
-      "url": "https://www.presseportal.de/rss/dienststelle_4970.rss2"
-    },
-    {
-      "id": "rec_580553a99552d6105898:added:2026-11-20T13:58:50.052644+00:00",
-      "title": "Added: POL-F: 261119 - 1447 Frankfurt: Erhebliche Verkehrseinschränkungen aufgrund diverser Innenstadtlagen am 20.11.2026 / https://www.presseportal.de/blaulicht/pm/4970/6394097",
-      "date_published": "2026-11-20T13:58:50.052644+00:00",
-      "_gleanyard": {
-        "change": "added",
-        "record": {
-          "id": "rec_580553a99552d6105898",
-          "title": "POL-F: 261119 - 1447 Frankfurt: Erhebliche Verkehrseinschränkungen aufgrund diverser Innenstadtlagen am 20.11.2026",
-          "source_url": "https://www.presseportal.de/blaulicht/pm/4970/6394097",
-          "city": "Frankfurt am Main",
-          "kind": "police_notice",
-          "published": "2026-11-19T14:03:13+01:00",
-          "_source": {
-            "source_id": "police-frankfurt",
-            "url": "https://www.presseportal.de/rss/dienststelle_4970.rss2",
-            "retrieved_at": "2026-11-20T13:58:50.047723+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-20T13:58:50.047723+00:00"
-          }
-        }
-      },
-      "url": "https://www.presseportal.de/rss/dienststelle_4970.rss2"
-    },
-    {
-      "id": "rec_02a50a5d780a8c1d0aa9:removed:2026-11-20T13:58:45.528747+00:00",
-      "title": "Removed: 49. Berliner CSD Berlin Pride / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2027-07-31 / 11:30",
-      "date_published": "2026-11-20T13:58:45.528747+00:00",
-      "_gleanyard": {
-        "change": "removed",
-        "record": {
-          "id": "rec_02a50a5d780a8c1d0aa9",
-          "title": "49. Berliner CSD Berlin Pride",
-          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-          "city": "Berlin",
-          "kind": "assembly",
-          "start_date": "2027-07-31",
-          "start_time": "11:30",
-          "end_time": "23:59",
-          "route": "Leipziger Str. - Leipziger Platz - Potsdamer Platz - Potsdamer Str. - Bülowstr. - Nollendorfplatz - Kleiststr. - An der Urania - Schillstr. - Lützowplatz - Klingelhöferstr. - Helmut-Kohl-Allee - Großer Stern - Straße des 17. Juni - Straße des 17. Juni zw. Kleiner Stern und Platz d. 18. März",
-          "_source": {
-            "source_id": "berlin-assemblies",
-            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-            "retrieved_at": "2026-11-18T13:54:45.272164+00:00",
-            "mode": "selectors",
-            "first_seen": "2026-10-31T10:54:29.384793+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
-    },
-    {
-      "id": "rec_ac8e640a351d8e6c03c3:removed:2026-11-20T13:58:45.528747+00:00",
-      "title": "Removed: 49. Berliner CSD Gemeinsam Eintreten für Demokratie und Menschenrechte / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2027-07-30 / 16:00",
-      "date_published": "2026-11-20T13:58:45.528747+00:00",
-      "_gleanyard": {
-        "change": "removed",
-        "record": {
-          "id": "rec_ac8e640a351d8e6c03c3",
-          "title": "49. Berliner CSD Gemeinsam Eintreten für Demokratie und Menschenrechte",
-          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-          "city": "Berlin",
-          "kind": "assembly",
-          "start_date": "2027-07-30",
-          "start_time": "16:00",
-          "end_time": "23:00",
-          "route": "Scheidemannstr. - Yitzhak-Rabin-Str. - Str. des 17. Juni - Platz des 18. März",
-          "_source": {
-            "source_id": "berlin-assemblies",
-            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-            "retrieved_at": "2026-11-18T13:54:45.272164+00:00",
-            "mode": "selectors",
-            "first_seen": "2026-10-31T10:54:29.384793+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
-    },
-    {
-      "id": "rec_e308cb38b055cef5a394:removed:2026-11-20T13:58:45.528747+00:00",
-      "title": "Removed: OMAS GEGEN RECHTS für Demokratie, Vielfalt und Rechtsstaatlichkeit, gegen Verschwörungsmythen, Lügen und Desinformation, wie sie von den Menschen mit Schildern auf dem Mittelstreifen der Schlossstraße verbreitet werden. (vom 17.11.2026 bis 13.04.2027 - jeweils Di.) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2027-04-06 / 17:00",
-      "date_published": "2026-11-20T13:58:45.528747+00:00",
-      "_gleanyard": {
-        "change": "removed",
-        "record": {
-          "id": "rec_e308cb38b055cef5a394",
-          "title": "OMAS GEGEN RECHTS für Demokratie, Vielfalt und Rechtsstaatlichkeit, gegen Verschwörungsmythen, Lügen und Desinformation, wie sie von den Menschen mit Schildern auf dem Mittelstreifen der Schlossstraße verbreitet werden. (vom 17.11.2026 bis 13.04.2027 - jeweils Di.)",
-          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-          "city": "Berlin",
-          "kind": "assembly",
-          "start_date": "2027-04-06",
-          "start_time": "17:00",
-          "end_time": "18:00",
-          "place": "Schloßstr.",
-          "postcode": "12163",
-          "_source": {
-            "source_id": "berlin-assemblies",
-            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-            "retrieved_at": "2026-11-18T13:54:45.272164+00:00",
-            "mode": "selectors",
-            "first_seen": "2026-11-10T13:26:28.839433+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
-    },
-    {
-      "id": "rec_1a12ed82daa344e69f8d:removed:2026-11-20T13:58:45.528747+00:00",
-      "title": "Removed: OMAS GEGEN RECHTS für Demokratie, Vielfalt und Rechtsstaatlichkeit, gegen Verschwörungsmythen, Lügen und Desinformation, wie sie von den Menschen mit Schildern auf dem Mittelstreifen der Schlossstraße verbreitet werden. (vom 17.11.2026 bis 13.04.2027 - jeweils Di.) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2027-03-30 / 17:00",
-      "date_published": "2026-11-20T13:58:45.528747+00:00",
-      "_gleanyard": {
-        "change": "removed",
-        "record": {
-          "id": "rec_1a12ed82daa344e69f8d",
-          "title": "OMAS GEGEN RECHTS für Demokratie, Vielfalt und Rechtsstaatlichkeit, gegen Verschwörungsmythen, Lügen und Desinformation, wie sie von den Menschen mit Schildern auf dem Mittelstreifen der Schlossstraße verbreitet werden. (vom 17.11.2026 bis 13.04.2027 - jeweils Di.)",
-          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-          "city": "Berlin",
-          "kind": "assembly",
-          "start_date": "2027-03-30",
-          "start_time": "17:00",
-          "end_time": "18:00",
-          "place": "Schloßstr.",
-          "postcode": "12163",
-          "_source": {
-            "source_id": "berlin-assemblies",
-            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-            "retrieved_at": "2026-11-18T13:54:45.272164+00:00",
-            "mode": "selectors",
-            "first_seen": "2026-11-10T13:26:28.839433+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
-    },
-    {
-      "id": "rec_63dfcd63734d25998866:removed:2026-11-20T13:58:45.528747+00:00",
-      "title": "Removed: OMAS GEGEN RECHTS für Demokratie, Vielfalt und Rechtsstaatlichkeit, gegen Verschwörungsmythen, Lügen und Desinformation, wie sie von den Menschen mit Schildern auf dem Mittelstreifen der Schlossstraße verbreitet werden. (vom 17.11.2026 bis 13.04.2027 - jeweils Di.) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2027-03-23 / 17:00",
-      "date_published": "2026-11-20T13:58:45.528747+00:00",
-      "_gleanyard": {
-        "change": "removed",
-        "record": {
-          "id": "rec_63dfcd63734d25998866",
-          "title": "OMAS GEGEN RECHTS für Demokratie, Vielfalt und Rechtsstaatlichkeit, gegen Verschwörungsmythen, Lügen und Desinformation, wie sie von den Menschen mit Schildern auf dem Mittelstreifen der Schlossstraße verbreitet werden. (vom 17.11.2026 bis 13.04.2027 - jeweils Di.)",
-          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-          "city": "Berlin",
-          "kind": "assembly",
-          "start_date": "2027-03-23",
-          "start_time": "17:00",
-          "end_time": "18:00",
-          "place": "Schloßstr.",
-          "postcode": "12163",
-          "_source": {
-            "source_id": "berlin-assemblies",
-            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-            "retrieved_at": "2026-11-18T13:54:45.272164+00:00",
-            "mode": "selectors",
-            "first_seen": "2026-11-10T13:26:28.839433+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
-    },
-    {
-      "id": "rec_8fed285151b9a94f4db9:removed:2026-11-20T13:58:45.528747+00:00",
-      "title": "Removed: OMAS GEGEN RECHTS für Demokratie, Vielfalt und Rechtsstaatlichkeit, gegen Verschwörungsmythen, Lügen und Desinformation, wie sie von den Menschen mit Schildern auf dem Mittelstreifen der Schlossstraße verbreitet werden. (vom 17.11.2026 bis 13.04.2027 - jeweils Di.) / https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/ / 2027-03-09 / 17:00",
-      "date_published": "2026-11-20T13:58:45.528747+00:00",
-      "_gleanyard": {
-        "change": "removed",
-        "record": {
-          "id": "rec_8fed285151b9a94f4db9",
-          "title": "OMAS GEGEN RECHTS für Demokratie, Vielfalt und Rechtsstaatlichkeit, gegen Verschwörungsmythen, Lügen und Desinformation, wie sie von den Menschen mit Schildern auf dem Mittelstreifen der Schlossstraße verbreitet werden. (vom 17.11.2026 bis 13.04.2027 - jeweils Di.)",
-          "source_url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-          "city": "Berlin",
-          "kind": "assembly",
-          "start_date": "2027-03-09",
-          "start_time": "17:00",
-          "end_time": "18:00",
-          "place": "Schloßstr.",
-          "postcode": "12163",
-          "_source": {
-            "source_id": "berlin-assemblies",
-            "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-            "retrieved_at": "2026-11-18T13:54:45.272164+00:00",
-            "mode": "selectors",
-            "first_seen": "2026-11-10T13:26:28.839433+00:00"
           }
         }
       },
