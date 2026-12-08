@@ -17,41 +17,41 @@
     "url": "https://github.com/spikinglabs/city-anomalies"
   },
   "run": {
-    "id": "47872441272-1",
+    "id": "48108341857-1",
     "status": "success",
-    "started_at": "2026-12-07T16:55:52Z",
-    "finished_at": "2026-12-07T16:56:04Z",
-    "duration_seconds": 12.056,
+    "started_at": "2026-12-08T16:38:13Z",
+    "finished_at": "2026-12-08T16:38:26Z",
+    "duration_seconds": 12.284,
     "attempt": 1,
     "trigger": "schedule",
-    "url": "https://github.com/spikinglabs/city-anomalies/actions/runs/47872441272"
+    "url": "https://github.com/spikinglabs/city-anomalies/actions/runs/48108341857"
   },
   "last_success": {
-    "id": "47872441272-1",
+    "id": "48108341857-1",
     "status": "success",
-    "started_at": "2026-12-07T16:55:52Z",
-    "finished_at": "2026-12-07T16:56:04Z",
-    "duration_seconds": 12.056,
+    "started_at": "2026-12-08T16:38:13Z",
+    "finished_at": "2026-12-08T16:38:26Z",
+    "duration_seconds": 12.284,
     "attempt": 1,
     "trigger": "schedule",
-    "url": "https://github.com/spikinglabs/city-anomalies/actions/runs/47872441272"
+    "url": "https://github.com/spikinglabs/city-anomalies/actions/runs/48108341857"
   },
   "datasets": [
     {
       "id": "city-anomalies",
-      "rows": 1108
+      "rows": 1090
     }
   ],
   "checks": [
     {
       "name": "berlin-assemblies",
       "status": "pass",
-      "value": 1107
+      "value": 1088
     },
     {
       "name": "police-duesseldorf",
       "status": "pass",
-      "value": 1
+      "value": 2
     },
     {
       "name": "police-frankfurt",
@@ -76,8 +76,8 @@
     "sources": 5,
     "sources_failing": 0,
     "sources_degraded": 0,
-    "records": 1108,
-    "rejections": 112,
+    "records": 1090,
+    "rejections": 131,
     "pages": 5,
     "model_calls": 0,
     "cost_eur": 0.0
@@ -86,5 +86,5 @@
     "name": "gleanyard",
     "version": "0.8.2"
   },
-  "written_at": "2026-12-07T16:56:04Z"
+  "written_at": "2026-12-08T16:38:26Z"
 }
